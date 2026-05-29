@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu - Lumière</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-text">Lumière</span>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="menu.html" class="nav-link active">Menu</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Our Menu</h1>
+        <p>Discover our exquisite culinary offerings</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section">
+        <div class="container">
+            <!-- Menu Filter -->
+            <div class="menu-filter">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="appetizers">Appetizers</button>
+                <button class="filter-btn" data-filter="entrees">Entrees</button>
+                <button class="filter-btn" data-filter="desserts">Desserts</button>
+                <button class="filter-btn" data-filter="beverages">Beverages</button>
+            </div>
+
+            <!-- Menu Items Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Appetizers -->
+                <div class="menu-card" data-category="appetizers">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Oyster Selection">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Oyster Selection</h3>
+                        <p class="menu-description">Fresh oysters from the finest beds, served with champagne mignonette</p>
+                        <p class="menu-price">$28</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="appetizers">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Foie Gras">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Foie Gras Terrine</h3>
+                        <p class="menu-description">Silky foie gras with brioche and fig jam compote</p>
+                        <p class="menu-price">$42</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="appetizers">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Scallops">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Pan-Seared Scallops</h3>
+                        <p class="menu-description">Diver scallops with truffle and saffron beurre blanc</p>
+                        <p class="menu-price">$36</p>
+                    </div>
+                </div>
+
+                <!-- Entrees -->
+                <div class="menu-card" data-category="entrees">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546068901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Ribeye Steak">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Prime Ribeye Steak</h3>
+                        <p class="menu-description">28oz dry-aged ribeye with roasted vegetables and red wine reduction</p>
+                        <p class="menu-price">$68</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="entrees">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Lobster">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Whole Maine Lobster</h3>
+                        <p class="menu-description">Poached lobster with champagne sauce and asparagus</p>
+                        <p class="menu-price">$72</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="entrees">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop" alt="Duck Breast">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Duck Breast à l'Orange</h3>
+                        <p class="menu-description">Perfectly seared duck with orange gastrique and seasonal vegetables</p>
+                        <p class="menu-price">$54</p>
+                    </div>
+                </div>
+
+                <!-- Desserts -->
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Chocolate Soufflé">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Chocolate Soufflé</h3>
+                        <p class="menu-description">Dark chocolate soufflé with vanilla crème anglaise and gold leaf</p>
+                        <p class="menu-price">$18</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Crème Brûlée">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Vanilla Crème Brûlée</h3>
+                        <p class="menu-description">Silky vanilla custard with torched caramelized sugar crust</p>
+                        <p class="menu-price">$14</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="desserts">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&h=300&fit=crop" alt="Berry Tart">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Seasonal Fruit Tart</h3>
+                        <p class="menu-description">Crispy pastry with pastry cream and fresh berries</p>
+                        <p class="menu-price">$16</p>
+                    </div>
+                </div>
+
+                <!-- Beverages -->
+                <div class="menu-card" data-category="beverages">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=400&h=300&fit=crop" alt="Champagne">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Dom Pérignon 2012</h3>
+                        <p class="menu-description">Prestigious champagne with notes of caramel and honey</p>
+                        <p class="menu-price">$180</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="beverages">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=400&h=300&fit=crop" alt="Red Wine">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>Château Lafite Rothschild</h3>
+                        <p class="menu-description">Elegant Bordeaux with complex fruit notes</p>
+                        <p class="menu-price">$250</p>
+                    </div>
+                </div>
+
+                <div class="menu-card" data-category="beverages">
+                    <div class="menu-card-image">
+                        <img src="https://images.unsplash.com/photo-1495521821757-a1efb6729352?w=400&h=300&fit=crop" alt="Cocktail">
+                    </div>
+                    <div class="menu-card-content">
+                        <h3>House Signature Cocktail</h3>
+                        <p class="menu-description">Crafted with premium spirits and fresh ingredients</p>
+                        <p class="menu-price">$22</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>Lumière</h4>
+                    <p>Experience luxury dining at its finest</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Hours</h4>
+                    <p>Lunch: 12:00 PM - 2:30 PM</p>
+                    <p>Dinner: 6:00 PM - 11:00 PM</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <p>📞 (555) 123-4567</p>
+                    <p>📧 info@lumiere.com</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#">Instagram</a>
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Lumière. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
